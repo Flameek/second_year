@@ -1,0 +1,65 @@
+Python 3.14.10
+self_check: OK
+Дополнительные проверки счётчиков и худшего случая: OK
+uniform     n=  1000 present linear        сравнений=    467.50 t=0.002225460 с
+uniform     n=  1000 present binary        сравнений=     16.93 t=0.000176750 с
+uniform     n=  1000 present interpolation сравнений=     10.78 t=0.000114831 с
+uniform     n=  1000 absent  linear        сравнений=   1000.00 t=0.005384957 с
+uniform     n=  1000 absent  binary        сравнений=     19.07 t=0.000174485 с
+uniform     n=  1000 absent  interpolation сравнений=      7.14 t=0.000126073 с
+uniform     n=  3000 present linear        сравнений=   1569.19 t=0.008270497 с
+uniform     n=  3000 present binary        сравнений=     20.10 t=0.000220895 с
+uniform     n=  3000 present interpolation сравнений=     12.38 t=0.000131173 с
+uniform     n=  3000 absent  linear        сравнений=   3000.00 t=0.016169991 с
+uniform     n=  3000 absent  binary        сравнений=     22.73 t=0.000215735 с
+uniform     n=  3000 absent  interpolation сравнений=      8.18 t=0.000087238 с
+uniform     n= 10000 present linear        сравнений=   5057.09 t=0.027778389 с
+uniform     n= 10000 present binary        сравнений=     23.44 t=0.000251704 с
+uniform     n= 10000 present interpolation сравнений=     12.62 t=0.000131773 с
+uniform     n= 10000 absent  linear        сравнений=  10000.00 t=0.054995268 с
+uniform     n= 10000 absent  binary        сравнений=     26.34 t=0.000244911 с
+uniform     n= 10000 absent  interpolation сравнений=      6.71 t=0.000074694 с
+uniform     n= 30000 present linear        сравнений=  15109.97 t=0.091437811 с
+uniform     n= 30000 present binary        сравнений=     26.64 t=0.000289336 с
+uniform     n= 30000 present interpolation сравнений=     13.90 t=0.000155169 с
+uniform     n= 30000 absent  linear        сравнений=  30000.00 t=0.179677931 с
+uniform     n= 30000 absent  binary        сравнений=     28.94 t=0.000281953 с
+uniform     n= 30000 absent  interpolation сравнений=      8.14 t=0.000093089 с
+uniform     n=100000 present linear        сравнений=  45967.59 t=0.301097288 с
+uniform     n=100000 present binary        сравнений=     30.10 t=0.000326789 с
+uniform     n=100000 present interpolation сравнений=     14.88 t=0.000165919 с
+uniform     n=100000 absent  linear        сравнений= 100000.00 t=0.658768101 с
+uniform     n=100000 absent  binary        сравнений=     32.50 t=0.000311790 с
+uniform     n=100000 absent  interpolation сравнений=      7.40 t=0.000085434 с
+exponential n=  1000 present linear        сравнений=    476.19 t=0.002168572 с
+exponential n=  1000 present binary        сравнений=     15.52 t=0.000162583 с
+exponential n=  1000 present interpolation сравнений=    107.12 t=0.000898518 с
+exponential n=  1000 absent  linear        сравнений=   1000.00 t=0.004920825 с
+exponential n=  1000 absent  binary        сравнений=     19.02 t=0.000176349 с
+exponential n=  1000 absent  interpolation сравнений=     34.87 t=0.000314084 с
+exponential n=  3000 present linear        сравнений=   1495.62 t=0.007523751 с
+exponential n=  3000 present binary        сравнений=     18.13 t=0.000211226 с
+exponential n=  3000 present interpolation сравнений=    147.80 t=0.001271426 с
+exponential n=  3000 absent  linear        сравнений=   3000.00 t=0.015608601 с
+exponential n=  3000 absent  binary        сравнений=     22.59 t=0.000207168 с
+exponential n=  3000 absent  interpolation сравнений=     33.52 t=0.000307261 с
+exponential n= 10000 present linear        сравнений=   4960.55 t=0.026290838 с
+exponential n= 10000 present binary        сравнений=     18.99 t=0.000207910 с
+exponential n= 10000 present interpolation сравнений=    207.04 t=0.001809610 с
+exponential n= 10000 absent  linear        сравнений=  10000.00 t=0.053642756 с
+exponential n= 10000 absent  binary        сравнений=     26.34 t=0.000241094 с
+exponential n= 10000 absent  interpolation сравнений=     32.91 t=0.000309035 с
+exponential n= 30000 present linear        сравнений=  14910.95 t=0.083710398 с
+exponential n= 30000 present binary        сравнений=     19.52 t=0.000216236 с
+exponential n= 30000 present interpolation сравнений=    217.16 t=0.002015286 с
+exponential n= 30000 absent  linear        сравнений=  30000.00 t=0.172700471 с
+exponential n= 30000 absent  binary        сравнений=     28.63 t=0.000259449 с
+exponential n= 30000 absent  interpolation сравнений=     27.52 t=0.000265891 с
+exponential n=100000 present linear        сравнений=  50509.69 t=0.323973018 с
+exponential n=100000 present binary        сравнений=     19.83 t=0.000222137 с
+exponential n=100000 present interpolation сравнений=    262.82 t=0.002723057 с
+exponential n=100000 absent  linear        сравнений= 100000.00 t=0.619553786 с
+exponential n=100000 absent  binary        сравнений=     32.51 t=0.000293294 с
+exponential n=100000 absent  interpolation сравнений=     23.08 t=0.000226586 с
+Независимая сверка результата и фактически выполненных сравнений: 46332 вызовов, OK
+AST заготовки: генераторы, self_check, прогрев/таймер и среднее сохранены, OK
