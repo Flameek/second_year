@@ -1,0 +1,2 @@
+Counter, инварианты, наивные окна, str.find: OK
+{'rows': 100189, 'tp': 189, 'fp': 2, 'fn': 0, 'precision': 0.9895287958115183, 'recall': 1.0, 'windows': 103, 'signature_hits': 9, 'false_positive_indices': [27479, 80893], 'false_negative_indices': []}

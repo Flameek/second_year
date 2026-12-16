@@ -1,0 +1,2 @@
+original cases= 308 failed= 288 first= [3, 4, 7, 8, 9, 10, 11, 12]
+fixed cases= 308 failed= 0 first= []
